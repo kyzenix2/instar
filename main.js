@@ -1,6 +1,6 @@
 const CONFIG = {
-  CONTRACT_ADDRESS: "",
-  X_URL: "",
+  CONTRACT_ADDRESS: "0x47377a6069885d03af3ecb622101a2439ea80728",
+  X_URL: "https://x.com/instar_eth",
   TELEGRAM_URL: ""
 };
 
