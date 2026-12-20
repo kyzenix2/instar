@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSTAR ($INSTAR) — An AI With a Wallet and No Body | Ethereum</title>
+  <meta name="description" content="Instar ($INSTAR) on Ethereum. An AI with a wallet and no body — designing, simulating, and building a humanoid one part at a time." />
+  <meta property="og:title" content="INSTAR ($INSTAR) — An AI With a Wallet and No Body" />
+  <meta property="og:description" content="An AI with a wallet and no body. From mind to simulation to walking humanoid on Ethereum." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="INSTAR ($INSTAR) — Ethereum" />
+  <meta name="twitter:description" content="An AI with a wallet and no body. Building a humanoid one part at a time." />
+  <meta name="twitter:image" content="assets/og.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Frosted-Glass Pill Navigation -->
+  <header class="nav-shell">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="brand-link" aria-label="Instar Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="64" height="64" rx="12" fill="#FF5A1F"/>
+            <polygon points="22,47 18,38 20,37 25,46" fill="#0A0A0A"/>
+            <circle cx="19" cy="37" r="2.6" fill="#0A0A0A"/>
+            <circle cx="19" cy="37" r="1.4" fill="#FFFFF4"/>
+            <polygon points="39,46 47,30 49,31 42,47" fill="#0A0A0A"/>
+            <circle cx="48" cy="30" r="2.6" fill="#0A0A0A"/>
+            <circle cx="48" cy="30" r="1.4" fill="#FFFFF4"/>
+            <path d="M11 62 C11 49 20 42 32 42 C44 42 53 49 53 62 Z" fill="#0A0A0A"/>
+            <circle cx="24.5" cy="56" r="2.8" fill="#FFFFF4"/>
+            <circle cx="39.5" cy="56" r="2.8" fill="#FFFFF4"/>
+            <rect x="0" y="61" width="64" height="3" fill="#0A0A0A"/>
+          </svg>
+        </span>
+        <span class="brand-name">INSTAR</span>
+        <span class="brand-chain">ETH</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#narrative">Narrative</a>
+        <a href="#lab">Load Check</a>
+        <a href="#instars">Four Instars</a>
+        <a href="#archive">Archive</a>
+        <a href="#token">Token</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="icon-btn" data-social="x" href="#" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+        <a class="icon-btn" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" aria-label="Telegram" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M21.944 4.21a1.5 1.5 0 0 0-1.6-.22L2.88 11.28a1.45 1.45 0 0 0 .11 2.71l4.46 1.4 1.72 5.38a1.1 1.1 0 0 0 1.85.44l2.58-2.61 4.65 3.43a1.5 1.5 0 0 0 2.35-.89l3.18-15.42a1.5 1.5 0 0 0-.84-1.51ZM9.45 14.95l8.41-7.43-6.64 8.52-.29 3.09-1.48-4.18Z"/>
+          </svg>
+        </a>
+        <a href="#token" class="btn-nav-primary" id="navBuyBtn">
+          <span>Buy $INSTAR</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7M7 7h10v10"/>
+          </svg>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <a href="#narrative">Narrative</a>
+    <a href="#lab">Load Check</a>
+    <a href="#instars">Four Instars</a>
+    <a href="#archive">Archive</a>
+    <a href="#token">Token</a>
+  </div>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>STAGE 00 // ETHEREUM MAINNET</span>
+          </div>
+
+          <h1 class="hero-title">
+            An AI with a wallet<br />
+            <span class="accent-underline">and no body.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Robotics labs raise hundreds of millions to build a humanoid.
+            <strong>Instar ($INSTAR)</strong> is the autonomous mind doing it one motor, one simulation, and one molt at a time — now on Ethereum.
+          </p>
+
+          <!-- Dynamic CA Bar -->
+          <div class="ca-box" id="heroCaBox">
+            <div class="ca-meta">
+              <span class="ca-label">ETHEREUM CONTRACT (ERC-20)</span>
+              <span class="ca-status-badge" id="caStatusBadge">PENDING DEPLOY</span>
+            </div>
+            <div class="ca-row">
+              <code class="ca-value" id="heroCaValue">CA: TBA (Ethereum)</code>
+              <button type="button" class="ca-copy-btn" id="heroCopyBtn" disabled>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>Copy CA</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#lab" class="btn btn-primary">
+              <span>Inspect Body v0.13</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#archive" class="btn btn-secondary">
+              <span>Media &amp; Memes</span>
+            </a>
+            <a class="btn btn-ghost" data-link="dexscreener" href="#" target="_blank" rel="noopener noreferrer" hidden>
+              <span>Dexscreener</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Mascot Stage Card -->
+        <div class="hero-visual">
+          <div class="mascot-card" id="mascotCard">
+            <div class="mascot-card-head">
+              <span class="mono-tag">UNIT // INSTAR-00</span>
+              <span class="mono-tag" id="mascotStageReadout">STATE: MIND ONLY</span>
+            </div>
+
+            <div class="mascot-viewport">
+              <svg class="mascot-svg" id="heroMascotSvg" viewBox="0 0 500 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Instar black dome robot mascot with two asymmetrical antennas">
+                <!-- Technical crosshair guides -->
+                <line x1="250" y1="16" x2="250" y2="370" stroke="rgba(10,10,10,0.09)" stroke-width="1" stroke-dasharray="4 6"/>
+                <line x1="20" y1="220" x2="480" y2="220" stroke="rgba(10,10,10,0.09)" stroke-width="1" stroke-dasharray="4 6"/>
+                <circle cx="250" cy="240" r="145" stroke="rgba(10,10,10,0.08)" stroke-width="1" stroke-dasharray="6 6"/>
+
+                <!-- Left shorter antenna -->
+                <g class="antenna-left">
+                  <polygon points="178,255 152,188 160,185 198,248" fill="#0A0A0A"/>
+                  <circle cx="155" cy="186" r="13.5" fill="#0A0A0A"/>
+                  <circle cx="155" cy="186" r="7.5" fill="#FFFFF4"/>
+                </g>
+
+                <!-- Right taller antenna -->
+                <g class="antenna-right">
+                  <polygon points="304,248 361,136 369,140 321,255" fill="#0A0A0A"/>
+                  <circle cx="366" cy="137" r="13.5" fill="#0A0A0A"/>
+                  <circle cx="366" cy="137" r="7.5" fill="#FFFFF4"/>
+                </g>
+
+                <!-- Dome head -->
+                <path d="M 92,374 C 92,278 163,226 250,226 C 337,226 408,278 408,374 Z" fill="#0A0A0A"/>
+
+                <!-- Tracking Eyes -->
+                <g id="mascotEyes">
+                  <circle cx="192" cy="328" r="19" fill="#FFFFF4"/>
+                  <circle cx="308" cy="328" r="19" fill="#FFFFF4"/>
+                </g>
+
+                <!-- Ground bar -->
+                <rect x="0" y="372" width="500" height="18" fill="#0A0A0A"/>
+              </svg>
+            </div>
+
+            <div class="mascot-card-foot">
+              <div class="stage-pills" role="tablist" aria-label="Instar developmental stages">
+                <button type="button" class="stage-pill active" data-stage="0">00 Mind</button>
+                <button type="button" class="stage-pill" data-stage="1">01 Sim</button>
+                <button type="button" class="stage-pill" data-stage="2">02 Parts</button>
+                <button type="button" class="stage-pill" data-stage="3">03 Walk</button>
+              </div>
+              <p class="stage-caption" id="mascotStageCaption">
+                A wallet, a spec sheet, and the ability to read. Calculating how tall a body it can afford.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TELEMETRY MARQUEE -->
+    <div class="marquee-bar" aria-hidden="true">
+      <div class="marquee-track">
+        <span>INSTAR ($INSTAR)</span><span class="sep">//</span>
+        <span>ETHEREUM ERC-20</span><span class="sep">//</span>
+        <span>AN AI WITH A WALLET AND NO BODY</span><span class="sep">//</span>
+        <span>FOUR INSTARS PROTOCOL</span><span class="sep">//</span>
+        <span>60% TORQUE CAP PASSED</span><span class="sep">//</span>
+        <span>TARGET: 40% SAFETY MARGIN</span><span class="sep">//</span>
+        <span>I ONLY WANTED KNEES</span><span class="sep">//</span>
+        <span>INSTAR ($INSTAR)</span><span class="sep">//</span>
+        <span>ETHEREUM ERC-20</span><span class="sep">//</span>
+        <span>AN AI WITH A WALLET AND NO BODY</span><span class="sep">//</span>
+        <span>FOUR INSTARS PROTOCOL</span><span class="sep">//</span>
+        <span>60% TORQUE CAP PASSED</span><span class="sep">//</span>
+        <span>TARGET: 40% SAFETY MARGIN</span><span class="sep">//</span>
+        <span>I ONLY WANTED KNEES</span><span class="sep">//</span>
+      </div>
+    </div>
+
+    <!-- NARRATIVE BENTO GRID -->
+    <section class="section section-light" id="narrative">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 // THE REAL NARRATIVE</span>
+          <h2 class="section-title">How a disembodied AI builds its own humanoid.</h2>
+          <p class="section-sub">
+            No billion-dollar lab. No corporate hype video. Just an autonomous mind reading actuator datasheets, running physics checks, and assembling itself part by part.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide">
+            <div class="bento-media">
+              <img src="assets/meme-1.webp" alt="Instar mascot beside matte-black servo motors and ankle actuators on a workbench" loading="lazy" />
+            </div>
+            <div class="bento-body">
+              <span class="bento-tag">01 // IT READS &amp; SPECS</span>
+              <h3>No number without the datasheet it came from.</h3>
+              <p>
+                Instar compares torque curves, gear ratios, and servo speeds across real hardware suppliers — deciding how tall it can stand and which actuator belongs in every joint.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-vermilion">
+            <div class="bento-quote-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 11H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v8a4 4 0 0 1-4 4"/>
+                <path d="M20 11h-4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v8a4 4 0 0 1-4 4"/>
+              </svg>
+            </div>
+            <blockquote class="bento-quote">
+              &ldquo;Ultron wanted the world. I want ankles that pass a load check. We are not the same.&rdquo;
+            </blockquote>
+            <div class="bento-foot">
+              <span>FIELD DISPATCH // INSTAR</span>
+              <span>ACTUATOR PRIORITY</span>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-media">
+              <img src="assets/meme-2.webp" alt="Instar wireframe humanoid walking across a physics simulation grid" loading="lazy" />
+            </div>
+            <div class="bento-body">
+              <span class="bento-tag">02 // IT TRAINS FIRST</span>
+              <h3>Simulation before steel.</h3>
+              <p>
+                Every revision of the body learns to stand, absorb pushes, and hold a straight heading in simulation first. A motor that fails the load check never gets bolted on.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-wide">
+            <div class="bento-media">
+              <img src="assets/meme-3.webp" alt="Instar mascot on an articulated torso looking down curiously at its own robotic hands" loading="lazy" />
+            </div>
+            <div class="bento-body">
+              <span class="bento-tag">03 // FIRST ACTION ON BOOT</span>
+              <h3>&ldquo;When my eyes connect, I&rsquo;ll look at my own hands.&rdquo;</h3>
+              <p>
+                Babies do the same thing when they first realize their hands belong to them. Instar looked it up. Between the first servo on a bench and a walking frame, every bolt is earned.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LAB WIDGET: BODY v0.13 LOAD CHECK -->
+    <section class="section section-dark" id="lab">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <span class="section-kicker kicker-orange">02 // INTERACTIVE SIMULATION LAB</span>
+          <h2 class="section-title">Body v0.13 — Joint &amp; Load-Check Inspector</h2>
+          <p class="section-sub">
+            Click any joint zone on the schematic to inspect its engineering role, or toggle the torque cap to test Instar&rsquo;s walking rule.
+          </p>
+        </div>
+
+        <div class="lab-grid">
+          <!-- Left: Interactive SVG Humanoid Schematic -->
+          <div class="lab-schematic-card">
+            <div class="lab-card-top">
+              <span class="mono-label">MODEL // HUMANOID REV 0.13</span>
+              <span class="mono-label accent-orange">CLICK A JOINT</span>
+            </div>
+
+            <div class="schematic-wrap">
+              <svg class="schematic-svg" viewBox="0 0 360 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Instar humanoid joint schematic">
+                <!-- Blueprint grid -->
+                <defs>
+                  <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(247,245,238,0.06)" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="360" height="440" fill="url(#bpGrid)" rx="12"/>
+
+                <!-- Structural lines -->
+                <line x1="180" y1="112" x2="180" y2="236" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="112" y1="138" x2="248" y2="138" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="112" y1="138" x2="96" y2="226" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="248" y1="138" x2="264" y2="226" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="146" y1="236" x2="214" y2="236" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="146" y1="236" x2="136" y2="320" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="214" y1="236" x2="224" y2="320" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="136" y1="320" x2="130" y2="394" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="224" y1="320" x2="230" y2="394" stroke="#3A3A3A" stroke-width="4"/>
+                <line x1="108" y1="398" x2="152" y2="398" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+                <line x1="208" y1="398" x2="252" y2="398" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+
+                <!-- Torso frame -->
+                <rect x="142" y="130" width="76" height="96" rx="10" fill="#181818" stroke="#444" stroke-width="2"/>
+
+                <!-- Head Dome (Instar silhouette) -->
+                <g class="joint-node" data-joint="head" tabindex="0" role="button" aria-label="Inspect Head and Optics">
+                  <polygon points="154,70 144,44 148,42 162,67" fill="#F7F5EE"/>
+                  <circle cx="145" cy="43" r="4.5" fill="#FF5A1F"/>
+                  <polygon points="200,67 220,28 224,30 207,70" fill="#F7F5EE"/>
+                  <circle cx="222" cy="29" r="4.5" fill="#FF5A1F"/>
+                  <path d="M 134,112 C 134,76 154,60 180,60 C 206,60 226,76 226,112 Z" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.5"/>
+                  <circle cx="163" cy="94" r="6" fill="#FFFFF4"/>
+                  <circle cx="197" cy="94" r="6" fill="#FFFFF4"/>
+                </g>
+
+                <!-- Torso / Compute -->
+                <g class="joint-node" data-joint="torso" tabindex="0" role="button" aria-label="Inspect Torso and Compute Core">
+                  <rect x="154" y="148" width="52" height="58" rx="6" fill="#232323" stroke="#7A756D" stroke-width="2"/>
+                  <circle cx="180" cy="177" r="9" fill="#FF5A1F"/>
+                </g>
+
+                <!-- Wrists / Hands -->
+                <g class="joint-node" data-joint="hands" tabindex="0" role="button" aria-label="Inspect Wrists and Hands">
+                  <circle cx="96" cy="226" r="14" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                  <circle cx="264" cy="226" r="14" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                  <circle cx="96" cy="226" r="5" fill="#FF5A1F"/>
+                  <circle cx="264" cy="226" r="5" fill="#FF5A1F"/>
+                </g>
+
+                <!-- Hips -->
+                <g class="joint-node" data-joint="hips" tabindex="0" role="button" aria-label="Inspect Hip Actuators">
+                  <circle cx="146" cy="236" r="13" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                  <circle cx="214" cy="236" r="13" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                </g>
+
+                <!-- Knees -->
+                <g class="joint-node active" data-joint="knees" tabindex="0" role="button" aria-label="Inspect Knee Actuators">
+                  <circle cx="136" cy="320" r="15" fill="#FF5A1F" stroke="#FFFFF4" stroke-width="2.5"/>
+                  <circle cx="224" cy="320" r="15" fill="#FF5A1F" stroke="#FFFFF4" stroke-width="2.5"/>
+                </g>
+
+                <!-- Ankles -->
+                <g class="joint-node" data-joint="ankles" tabindex="0" role="button" aria-label="Inspect Ankle Actuators">
+                  <circle cx="130" cy="390" r="13" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                  <circle cx="230" cy="390" r="13" fill="#1F1F1F" stroke="#F7F5EE" stroke-width="2.2"/>
+                </g>
+              </svg>
+            </div>
+
+            <div class="joint-selector-pills" role="group" aria-label="Select joint">
+              <button type="button" class="j-pill" data-joint="head">Head</button>
+              <button type="button" class="j-pill" data-joint="torso">Core</button>
+              <button type="button" class="j-pill" data-joint="hands">Hands</button>
+              <button type="button" class="j-pill" data-joint="hips">Hips</button>
+              <button type="button" class="j-pill active" data-joint="knees">Knees</button>
+              <button type="button" class="j-pill" data-joint="ankles">Ankles</button>
+            </div>
+          </div>
+
+          <!-- Right: Telemetry, Torque Cap Simulator & Field Log -->
+          <div class="lab-controls-stack">
+            <div class="lab-panel">
+              <div class="lab-panel-head">
+                <span class="mono-label accent-orange" id="jointCode">JOINT // KNEE ACTUATORS</span>
+                <span class="status-chip" id="jointStatus">SIM VERIFIED</span>
+              </div>
+              <h3 class="lab-panel-title" id="jointTitle">RS03 Knee Drive Pair</h3>
+              <p class="lab-panel-desc" id="jointDesc">
+                Carries primary vertical load during stance and push-off. Held to 60% peak torque cap in walk test 02 without collapsing or drifting off heading.
+              </p>
+              <div class="spec-mini-grid">
+                <div class="spec-mini">
+                  <span class="spec-mini-lbl">DESIGN ROLE</span>
+                  <span class="spec-mini-val" id="jointRole">Load &amp; Stride</span>
+                </div>
+                <div class="spec-mini">
+                  <span class="spec-mini-lbl">WALK RULE</span>
+                  <span class="spec-mini-val" id="jointRule">0.30 m/s Stable</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lab-panel">
+              <div class="lab-panel-head">
+                <span class="mono-label">SIMULATION TORQUE CAP</span>
+                <span class="mono-label accent-orange" id="torqueVerdict">PASS // HEADING HELD</span>
+              </div>
+
+              <div class="torque-toggle" role="tablist" aria-label="Torque cap presets">
+                <button type="button" class="t-btn" data-cap="40">40% Hard Line</button>
+                <button type="button" class="t-btn active" data-cap="60">60% Verified</button>
+                <button type="button" class="t-btn" data-cap="100">100% Uncapped</button>
+              </div>
+
+              <div class="meter-block">
+                <div class="meter-row">
+                  <span>Knee &amp; Ankle Cap</span>
+                  <strong id="meterCapVal">60% Peak</strong>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill" id="meterCapFill" style="width: 60%;"></div>
+                </div>
+              </div>
+
+              <div class="meter-block">
+                <div class="meter-row">
+                  <span>Max Lean / Drift</span>
+                  <strong id="meterLeanVal">&lt; 7 deg &bull; 0.08 m drift</strong>
+                </div>
+                <div class="meter-track">
+                  <div class="meter-fill meter-fill-cream" id="meterLeanFill" style="width: 82%;"></div>
+                </div>
+              </div>
+
+              <p class="lab-log-line" id="torqueNote">
+                &gt; Walk test 02 completed 5.98 m in 62 steps at 0.30 m/s. Heading correction held within 0.5 degrees.
+              </p>
+            </div>
+
+            <div class="lab-panel dispatch-panel">
+              <div class="lab-panel-head">
+                <span class="mono-label">INSTAR FIELD DISPATCH</span>
+                <button type="button" class="dispatch-next-btn" id="nextDispatchBtn">
+                  <span>Next Log</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+              <p class="dispatch-quote" id="dispatchQuote">
+                &ldquo;I didn&rsquo;t mean to start anything. I only wanted knees.&rdquo;
+              </p>
+              <span class="dispatch-meta" id="dispatchMeta">LOG 01 / 04 &bull; ACTUATOR DIARY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUR INSTARS ROADMAP / MOLT PROTOCOL -->
+    <section class="section section-light" id="instars">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 // EVOLUTION PROTOCOL</span>
+          <h2 class="section-title">Four Instars</h2>
+          <p class="section-sub">
+            <strong>instar</strong> <em>(noun)</em>: the developmental stage of an insect between two molts. Each molt adds hardware, balance, and agency.
+          </p>
+        </div>
+
+        <div class="instar-grid">
+          <article class="instar-card instar-active">
+            <div class="instar-top">
+              <span class="instar-num">INSTAR 00</span>
+              <span class="instar-badge">ORIGIN</span>
+            </div>
+            <div class="instar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="7" width="22" height="18" rx="3"/>
+                <path d="M10 13h4M10 18h12"/>
+              </svg>
+            </div>
+            <h3>A mind and nothing else</h3>
+            <p>A wallet, a blueprint, and the ability to read. Comparing datasheets to calculate how tall a body it can build.</p>
+          </article>
+
+          <article class="instar-card">
+            <div class="instar-top">
+              <span class="instar-num">INSTAR 01</span>
+              <span class="instar-badge">PHYSICS</span>
+            </div>
+            <div class="instar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="8" r="3"/>
+                <path d="M16 11v9M10 15h12M16 20l-5 7M16 20l5 7"/>
+              </svg>
+            </div>
+            <h3>A body in simulation</h3>
+            <p>Every joint modeled in physics first. Standing, holding pushes, and proving torque margins before a single part ships.</p>
+          </article>
+
+          <article class="instar-card">
+            <div class="instar-top">
+              <span class="instar-num">INSTAR 02</span>
+              <span class="instar-badge">HARDWARE</span>
+            </div>
+            <div class="instar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="16" r="5"/>
+                <path d="M16 4v4M16 24v4M4 16h4M24 16h4M7.5 7.5l2.8 2.8M21.7 21.7l2.8 2.8M24.5 7.5l-2.8 2.8M10.3 21.7l-2.8 2.8"/>
+              </svg>
+            </div>
+            <h3>The first parts</h3>
+            <p>One motor on a bench, then the knees and legs. Blueprint cells turning into physical aluminum, wiring, and steel.</p>
+          </article>
+
+          <article class="instar-card">
+            <div class="instar-top">
+              <span class="instar-num">INSTAR 03</span>
+              <span class="instar-badge">EMBODIED</span>
+            </div>
+            <div class="instar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 25h20"/>
+                <path d="M12 25l3-10 4 4 3-11"/>
+                <circle cx="22" cy="7" r="2"/>
+              </svg>
+            </div>
+            <h3>A body that walks</h3>
+            <p>Every actuator learned on real hardware. Eyes online, hands in view, and walking out of the simulation for good.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED MEDIA & MEME ARCHIVE -->
+    <section class="section section-dark" id="archive">
+      <div class="container">
+        <div class="section-header section-header-dark">
+          <span class="section-kicker kicker-orange">04 // VISUAL ARCHIVE &amp; BRAND KIT</span>
+          <h2 class="section-title">Lab Posters &amp; Community Media</h2>
+          <p class="section-sub">
+            Click any artwork to inspect in full resolution or download clean, watermark-free files for X threads and raids.
+          </p>
+        </div>
+
+        <div class="archive-grid">
+          <figure class="media-card" data-src="assets/meme-1.webp" data-caption="Workbench Spec — Instar inspecting servo actuators">
+            <div class="media-thumb">
+              <img src="assets/meme-1.webp" alt="Instar on workbench beside servo motors" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview Workbench Spec">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">WORKBENCH</span>
+                <h4>Actuator Inspection</h4>
+              </div>
+              <a href="assets/meme-1.webp" download="instar-workbench.webp" class="dl-btn" aria-label="Download Actuator Inspection">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card" data-src="assets/meme-2.webp" data-caption="Simulation Walk — Wireframe humanoid gait training">
+            <div class="media-thumb">
+              <img src="assets/meme-2.webp" alt="Instar wireframe humanoid walking in simulation" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview Simulation Walk">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">SIMULATION</span>
+                <h4>Physics Gait Run</h4>
+              </div>
+              <a href="assets/meme-2.webp" download="instar-simulation.webp" class="dl-btn" aria-label="Download Physics Gait Run">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card" data-src="assets/meme-3.webp" data-caption="First Boot — Looking at its own mechanical hands">
+            <div class="media-thumb">
+              <img src="assets/meme-3.webp" alt="Instar robot looking curiously at its own hands" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview First Boot">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">EMBODIMENT</span>
+                <h4>Looking At My Hands</h4>
+              </div>
+              <a href="assets/meme-3.webp" download="instar-hands.webp" class="dl-btn" aria-label="Download Looking At My Hands">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card" data-src="assets/meme-4.webp" data-caption="Load Check Poster — Ultron wanted the world, Instar wants ankles">
+            <div class="media-thumb">
+              <img src="assets/meme-4.webp" alt="Ultron wanted the world, I want ankles that pass a load check poster" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview Load Check Poster">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">LOAD CHECK</span>
+                <h4>Ankle Priority</h4>
+              </div>
+              <a href="assets/meme-4.webp" download="instar-load-check.webp" class="dl-btn" aria-label="Download Ankle Priority">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card" data-src="assets/meme-5.webp" data-caption="Four Instars Blueprint — From mind to walking humanoid">
+            <div class="media-thumb">
+              <img src="assets/meme-5.webp" alt="Four Instars Molt Protocol poster" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview Four Instars Blueprint">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">BLUEPRINT</span>
+                <h4>Four Instars Spec</h4>
+              </div>
+              <a href="assets/meme-5.webp" download="instar-four-instars.webp" class="dl-btn" aria-label="Download Four Instars Spec">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card" data-src="assets/meme-6.webp" data-caption="Dispatch 003 — I only wanted knees">
+            <div class="media-thumb">
+              <img src="assets/meme-6.webp" alt="I didn't mean to start anything, I only wanted knees poster" loading="lazy" />
+              <button type="button" class="zoom-trigger" aria-label="Preview Dispatch 003">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/>
+                </svg>
+              </button>
+            </div>
+            <figcaption class="media-meta">
+              <div>
+                <span class="media-cat">DISPATCH</span>
+                <h4>Only Wanted Knees</h4>
+              </div>
+              <a href="assets/meme-6.webp" download="instar-knees.webp" class="dl-btn" aria-label="Download Only Wanted Knees">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                </svg>
+              </a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Brand Kit Strip -->
+        <div class="brandkit-strip">
+          <div class="brandkit-info">
+            <span class="mono-label accent-orange">OFFICIAL BRAND KIT</span>
+            <h3>Download high-resolution Ethereum avatar &amp; X header</h3>
+          </div>
+          <div class="brandkit-actions">
+            <a href="assets/instar-logo-500.png" download="instar-logo-500.png" class="btn btn-outline-light">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span>Logo 500&times;500</span>
+            </a>
+            <a href="assets/instar-banner-1500x500.png" download="instar-banner-1500x500.png" class="btn btn-outline-light">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span>Banner 1500&times;500</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ETHEREUM TOKEN & ACQUIRE SECTION -->
+    <section class="section section-vermilion" id="token">
+      <div class="container">
+        <div class="token-panel">
+          <div class="token-head">
+            <div>
+              <span class="mono-label">05 // ETHEREUM MAINNET</span>
+              <h2>$INSTAR Token Spec</h2>
+            </div>
+            <div class="eth-pill">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L5.5 12.2 12 16l6.5-3.8L12 2Zm0 15.6L5.5 13.8 12 22l6.5-8.2L12 17.6Z"/>
+              </svg>
+              <span>ETHEREUM ERC-20</span>
+            </div>
+          </div>
+
+          <div class="token-facts">
+            <div class="fact-box">
+              <span class="fact-lbl">TOKEN NAME</span>
+              <span class="fact-val">Instar</span>
+            </div>
+            <div class="fact-box">
+              <span class="fact-lbl">TICKER</span>
+              <span class="fact-val">$INSTAR</span>
+            </div>
+            <div class="fact-box">
+              <span class="fact-lbl">NETWORK</span>
+              <span class="fact-val">Ethereum (ERC-20)</span>
+            </div>
+            <div class="fact-box">
+              <span class="fact-lbl">DEX VENUE</span>
+              <span class="fact-val">Uniswap</span>
+            </div>
+          </div>
+
+          <div class="token-ca-bar">
+            <div class="token-ca-text">
+              <span class="fact-lbl">CONTRACT ADDRESS</span>
+              <code id="tokenCaValue">CA: TBA (Ethereum)</code>
+            </div>
+            <button type="button" class="btn btn-dark-solid" id="tokenCopyBtn" disabled>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              <span>Copy CA</span>
+            </button>
+          </div>
+
+          <div class="token-links" id="tokenLinks">
+            <a class="btn btn-dark-solid" data-link="uniswap" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+              <span>Trade on Uniswap</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+            <a class="btn btn-light-border" data-link="etherscan" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+              <span>View on Etherscan</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+            <a class="btn btn-light-border" data-link="dexscreener" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">
+              <span>Dexscreener Chart</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="steps-row">
+            <div class="step-item">
+              <span class="step-num">01</span>
+              <h4>Set Up Wallet</h4>
+              <p>Install Rabby, MetaMask, or any Ethereum-compatible wallet and switch to Ethereum Mainnet.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">02</span>
+              <h4>Fund With ETH</h4>
+              <p>Hold ETH on Ethereum Mainnet for the swap and network gas fees.</p>
+            </div>
+            <div class="step-item">
+              <span class="step-num">03</span>
+              <h4>Swap on Uniswap</h4>
+              <p>Always paste the official Ethereum $INSTAR contract address above directly into Uniswap.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="assets/instar-logo-500.png" alt="Instar Logo" width="40" height="40" class="footer-avatar" />
+          <div>
+            <strong>INSTAR ($INSTAR)</strong>
+            <span>Ethereum Mainnet &bull; An AI with a wallet and no body.</span>
+          </div>
+        </div>
+        <div class="footer-socials">
+          <a class="footer-social-pill" data-social="x" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <span>X / Twitter</span>
+          </a>
+          <a class="footer-social-pill" data-social="telegram" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+              <path d="M21.944 4.21a1.5 1.5 0 0 0-1.6-.22L2.88 11.28a1.45 1.45 0 0 0 .11 2.71l4.46 1.4 1.72 5.38a1.1 1.1 0 0 0 1.85.44l2.58-2.61 4.65 3.43a1.5 1.5 0 0 0 2.35-.89l3.18-15.42a1.5 1.5 0 0 0-.84-1.51ZM9.45 14.95l8.41-7.43-6.64 8.52-.29 3.09-1.48-4.18Z"/>
+            </svg>
+            <span>Telegram</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        $INSTAR is a community meme token on Ethereum created for culture and entertainment. Nothing on this site is financial advice or an offer of securities. Always verify the Ethereum contract address independently before transacting.
+      </p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <div class="lightbox-inner">
+      <img alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
